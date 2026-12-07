@@ -1,0 +1,1311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>激情九九久久九九久久_视频品牌社区_原创短片与创作者专区</title>
+<meta name="description" content="激情九九久久九九久久是一个视频品牌社区，提供原创短片、创作者访谈、系列栏目、社区活动与观看指南等具体内容条目，适合喜欢视频创作与社区互动的观众浏览。">
+<meta name="keywords" content="原创短片社区,视频创作者专区,系列栏目更新,社区活动日历,短片观看指南">
+<style>
+:root{
+  --brand:#e0452c;
+  --brand-deep:#b32e1a;
+  --brand-soft:#fdeee9;
+  --ink:#1c1a19;
+  --ink-2:#3d3936;
+  --muted:#6f6864;
+  --line:#e6e1dd;
+  --bg:#fbf8f6;
+  --panel:#ffffff;
+  --gold:#c8912f;
+  --gold-soft:#fbf1dd;
+  --teal:#1f6f6b;
+  --teal-soft:#e6f2f1;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 2px 10px rgba(28,26,25,.06);
+  --shadow-lg:0 10px 30px rgba(28,26,25,.10);
+  --sticky-h:104px;
+  --wrap:1300px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h)}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.32;font-weight:700;letter-spacing:.2px}
+p{margin:0 0 .9em}
+ul,ol{margin:0 0 .9em;padding-left:1.25em}
+li{margin:.28em 0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶区 ============ */
+.sticky-top{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 55%,#e2653f);
+  color:#fff;font-size:13.5px;letter-spacing:.3px;
+}
+.announce-in{
+  max-width:var(--wrap);margin:0 auto;padding:8px 22px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.announce .tag{
+  background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);
+  padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;
+}
+.announce a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap;font-weight:600}
+.announce a:hover{opacity:.85}
+
+.site-header{
+  background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(28,26,25,.03);
+}
+.header-in{
+  max-width:var(--wrap);margin:0 auto;padding:12px 22px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand svg{flex:none}
+.brand-name{
+  font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--ink);
+  line-height:1.2;word-break:break-word;
+}
+.brand-sub{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:1.6px}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:7px 11px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ink-2);
+  transition:.18s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 16px;font-size:14px;font-weight:700;transition:.18s;white-space:nowrap;
+}
+.btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn-primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(224,69,44,.16),transparent 68%),
+    radial-gradient(700px 340px at 6% 110%,rgba(31,111,107,.14),transparent 70%),
+    linear-gradient(180deg,#fff,#fdf6f3);
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  max-width:var(--wrap);margin:0 auto;padding:46px 22px 52px;
+  display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;
+  letter-spacing:1.4px;color:var(--brand-deep);background:var(--brand-soft);
+  border:1px solid #f7d3c8;padding:5px 13px;border-radius:999px;margin-bottom:16px;
+}
+.hero-kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand)}
+h1{font-size:clamp(30px,4.4vw,46px);letter-spacing:1px;color:var(--ink)}
+.hero h1 span{color:var(--brand)}
+.hero-lead{
+  margin-top:16px;font-size:16.5px;color:var(--ink-2);max-width:34em;line-height:1.85;
+}
+.hero-lead strong{color:var(--brand-deep)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-stats{
+  display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;padding-top:20px;
+  border-top:1px dashed var(--line);
+}
+.hero-stats div{font-size:13px;color:var(--muted)}
+.hero-stats b{display:block;font-size:22px;color:var(--ink);line-height:1.3;letter-spacing:.5px}
+
+.hero-visual{position:relative}
+.hero-visual .frame{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:var(--shadow-lg);
+}
+.hero-visual img{border-radius:12px;width:100%;height:auto;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:9px 14px;box-shadow:var(--shadow-lg);font-size:12.5px;font-weight:700;
+  display:flex;align-items:center;gap:8px;color:var(--ink-2);
+}
+.hero-badge i{
+  width:9px;height:9px;border-radius:50%;background:#e0452c;display:inline-block;
+  box-shadow:0 0 0 4px rgba(224,69,44,.16);
+}
+.hero-wave{position:absolute;right:-16px;top:-16px;opacity:.9}
+
+/* ============ 主布局：三栏门户 ============ */
+.layout{
+  max-width:var(--wrap);margin:0 auto;padding:34px 22px 10px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 268px;gap:30px;align-items:start;
+}
+.channel-rail{position:sticky;top:calc(var(--sticky-h) + 12px)}
+.rail-box{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;box-shadow:var(--shadow);
+}
+.rail-box + .rail-box{margin-top:16px}
+.rail-title{
+  font-size:12px;font-weight:800;letter-spacing:1.6px;color:var(--muted);
+  margin:0 0 10px;padding-left:2px;
+}
+.chan-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 9px;border-radius:8px;font-size:14px;font-weight:600;color:var(--ink-2);
+  transition:.16s;
+}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chan-list a span{font-size:11.5px;color:var(--muted);font-weight:600}
+.rail-note{font-size:12.5px;color:var(--muted);line-height:1.7;margin:8px 0 0}
+
+.main-col{min-width:0}
+.side-col{position:sticky;top:calc(var(--sticky-h) + 12px);display:flex;flex-direction:column;gap:18px}
+
+/* ============ 通用板块 ============ */
+.section{margin-bottom:44px;scroll-margin-top:var(--sticky-h)}
+.section-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  padding-bottom:12px;margin-bottom:20px;border-bottom:2px solid var(--ink);
+}
+.section-head h2{font-size:22px;letter-spacing:.4px}
+.section-head .eyebrow{
+  display:block;font-size:11.5px;font-weight:800;letter-spacing:2px;color:var(--brand);
+  margin-bottom:5px;
+}
+.section-head .more{font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap}
+.section-head .more:hover{color:var(--brand-deep)}
+.lede{font-size:15px;color:var(--ink-2);line-height:1.9}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow);
+}
+.overview p:last-child{margin-bottom:0}
+.overview .hl{color:var(--brand-deep);font-weight:700}
+.pull{
+  margin:18px 0 4px;padding:14px 18px;background:var(--gold-soft);
+  border-left:4px solid var(--gold);border-radius:0 10px 10px 0;font-size:14.5px;color:#6a4c14;
+}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#f0cfc5}
+.card-thumb{position:relative;aspect-ratio:4/3;background:#eee}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-thumb .type{
+  position:absolute;left:10px;top:10px;background:rgba(28,26,25,.82);color:#fff;
+  font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:16px;line-height:1.45}
+.card-body h3 a:hover{color:var(--brand-deep)}
+.card-desc{font-size:13.5px;color:var(--ink-2);line-height:1.72;margin:0;flex:1}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);white-space:nowrap;
+}
+.tag.t2{background:var(--teal-soft);color:var(--teal)}
+.tag.t3{background:var(--gold-soft);color:#8a6114}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px;
+}
+.card-meta b{color:var(--brand);font-size:13px}
+
+/* 动态列表 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.update-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;
+  padding:13px 18px;border-bottom:1px solid var(--line);
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:#fdf9f7}
+.update-time{font-size:12.5px;font-weight:800;color:var(--brand-deep);letter-spacing:.3px}
+.update-item strong{font-size:14.5px;display:block;line-height:1.5}
+.update-item p{margin:2px 0 0;font-size:13px;color:var(--muted);line-height:1.6}
+.update-kind{
+  font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;
+  background:var(--teal-soft);color:var(--teal);white-space:nowrap;
+}
+
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:13.5px;font-weight:700;color:var(--ink-2);transition:.16s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-bar button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.cat-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 15px;transition:.16s;
+}
+.cat-card:hover{border-color:var(--brand);background:#fffdfc;transform:translateY(-2px)}
+.cat-card b{display:block;font-size:15px;margin-bottom:4px}
+.cat-card span{font-size:12.5px;color:var(--muted);line-height:1.6;display:block}
+.cat-card em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--brand-deep)}
+.cat-card[hidden]{display:none}
+.no-result{
+  display:none;padding:16px 18px;border:1px dashed var(--line);border-radius:var(--radius-sm);
+  background:#fff;font-size:14px;color:var(--muted);
+}
+.no-result.show{display:block}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;box-shadow:var(--shadow);
+}
+.deep h3{font-size:17.5px;margin:24px 0 10px;padding-left:12px;border-left:4px solid var(--brand)}
+.deep h3:first-of-type{margin-top:6px}
+.deep p,.deep li{font-size:15px;color:var(--ink-2);line-height:1.9}
+.deep .compare{
+  width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:13.5px;
+}
+.deep .compare th,.deep .compare td{
+  border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;
+}
+.deep .compare th{background:#fdf4f1;font-weight:800;color:var(--brand-deep);white-space:nowrap}
+.deep .compare td{color:var(--ink-2)}
+.table-scroll{overflow-x:auto}
+
+/* 体验指南：编号步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:14px}
+.steps li{
+  counter-increment:step;position:relative;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px 20px 16px 62px;box-shadow:var(--shadow);
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);position:absolute;left:18px;top:16px;
+  font-size:16px;font-weight:800;color:var(--brand);letter-spacing:.5px;
+}
+.steps b{display:block;font-size:15.5px;margin-bottom:4px}
+.steps p{margin:0;font-size:14px;color:var(--ink-2);line-height:1.8}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0;overflow:hidden;
+}
+details[open]{border-color:#f0cfc5;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:14px 18px;font-size:15px;font-weight:700;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:19px;font-weight:700;color:var(--brand);flex:none;line-height:1;
+}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 16px;margin:0;font-size:14px;color:var(--ink-2);line-height:1.85}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:14px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;
+}
+.comment-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:13px;font-weight:800;color:#fff;letter-spacing:.5px;
+}
+.comment-top b{font-size:13.5px}
+.comment-top time{font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.comment p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.78}
+.comment .on{font-size:12px;color:var(--brand-deep);font-weight:700}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:18px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:.18s;
+}
+.news-item:hover{border-color:#f0cfc5;transform:translateX(3px)}
+.news-item img{width:100%;height:100%;min-height:106px;object-fit:cover}
+.news-body{padding:13px 18px 14px 0}
+.news-body h3{font-size:15.5px;margin-bottom:5px}
+.news-body h3 a:hover{color:var(--brand-deep)}
+.news-body p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.72}
+.news-date{font-size:12px;font-weight:800;color:var(--brand);letter-spacing:.5px;margin-bottom:4px}
+
+/* 相关推荐：标签索引 */
+.reco-wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.reco{
+  display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:11px 14px;font-size:14px;font-weight:700;transition:.16s;
+}
+.reco:hover{border-color:var(--brand);color:var(--brand-deep);background:#fffdfc}
+.reco i{
+  font-style:normal;font-size:11.5px;font-weight:800;color:var(--brand);flex:none;
+  background:var(--brand-soft);border-radius:5px;padding:1px 6px;
+}
+
+/* 榜单 */
+.rank{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:6px 0;box-shadow:var(--shadow);overflow:hidden;
+}
+.rank ol{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank li{
+  counter-increment:rk;display:grid;grid-template-columns:30px 1fr auto;gap:12px;
+  align-items:center;padding:10px 18px;border-bottom:1px solid var(--line);
+}
+.rank li:last-child{border-bottom:0}
+.rank li::before{
+  content:counter(rk);font-size:13px;font-weight:800;color:var(--muted);text-align:center;
+}
+.rank li:nth-child(-n+3)::before{color:#fff;background:var(--brand);border-radius:6px;padding:1px 0}
+.rank li b{font-size:14px;font-weight:700}
+.rank li small{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-top:1px}
+.rank li em{font-style:normal;font-size:13px;font-weight:800;color:var(--brand);white-space:nowrap}
+
+/* 侧栏 */
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 18px;box-shadow:var(--shadow);
+}
+.side-card h3{
+  font-size:14px;letter-spacing:.6px;margin-bottom:12px;padding-bottom:9px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;
+}
+.side-card h3::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--brand)}
+.side-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.side-list li{font-size:13.5px;line-height:1.6;display:flex;gap:8px}
+.side-list li span{font-size:11.5px;font-weight:800;color:var(--brand);flex:none;min-width:20px}
+.side-list li a:hover{color:var(--brand-deep)}
+.side-list li small{display:block;color:var(--muted);font-size:12px;font-weight:500}
+.mini-search{display:flex;gap:8px;margin-bottom:10px}
+.mini-search input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:8px 11px;
+  font:inherit;font-size:13.5px;background:#fff;color:var(--ink);
+}
+.mini-search input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.mini-search button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:8px;
+  padding:0 14px;font-size:13.5px;font-weight:700;
+}
+.mini-search button:hover{background:var(--brand-deep)}
+.search-out{font-size:13px;color:var(--muted);line-height:1.7;min-height:20px}
+.search-out b{color:var(--brand-deep)}
+.side-quote{
+  background:linear-gradient(160deg,#fff5f1,#fdeee9);border:1px solid #f7d3c8;
+  border-radius:var(--radius);padding:16px 17px;font-size:13.5px;color:#7a3423;line-height:1.8;
+}
+.side-quote b{display:block;font-size:14px;color:var(--brand-deep);margin-bottom:6px}
+.side-quote cite{display:block;font-style:normal;font-size:12px;color:#9b6252;margin-top:8px}
+
+/* 页尾 */
+.site-footer{
+  margin-top:20px;background:#221e1c;color:#d7d0cb;padding:44px 22px 26px;
+}
+.footer-in{max-width:var(--wrap);margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand .brand-name{color:#fff;font-size:18px}
+.footer-brand .brand-sub{color:#a89e98}
+.footer-desc{font-size:13.5px;line-height:1.85;color:#b6ada7;max-width:30em}
+.footer-col h4{font-size:13px;letter-spacing:1.4px;color:#fff;margin-bottom:12px}
+.footer-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.footer-col a{font-size:13.5px;color:#b6ada7}
+.footer-col a:hover{color:#ffb9a4}
+.footer-bottom{
+  margin-top:32px;padding-top:18px;border-top:1px solid #3a3431;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12.5px;color:#948b86;line-height:1.8;
+}
+.footer-bottom p{margin:0}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:50;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;box-shadow:var(--shadow-lg);display:grid;place-items:center;
+  font-size:16px;font-weight:800;color:var(--brand-deep);
+}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .side-col{grid-column:1 / -1;position:static;flex-direction:row;flex-wrap:wrap;gap:16px}
+  .side-col > *{flex:1 1 260px}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:30px}
+  .hero-visual{max-width:520px}
+  .hero-badge{left:8px;bottom:12px}
+  .main-nav{width:100%;margin-left:0;order:3;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .main-nav a{white-space:nowrap}
+  .header-actions{margin-left:auto}
+  .layout{grid-template-columns:1fr}
+  .channel-rail{position:static;order:-1}
+  .chan-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .chan-list a{background:#fdf6f3;border:1px solid var(--line)}
+  .update-item{grid-template-columns:88px 1fr;gap:12px}
+  .update-item .update-kind{grid-column:2;justify-self:start}
+}
+@media (max-width:740px){
+  :root{--sticky-h:150px}
+  body{font-size:15.5px}
+  .header-in{padding:10px 16px;gap:12px}
+  .brand-name{font-size:17px}
+  .main-nav{order:4}
+  .header-actions .btn{padding:7px 12px;font-size:13px}
+  .hero-in{padding:30px 16px 36px}
+  .layout{padding:24px 16px 6px;gap:24px}
+  .overview,.deep{padding:20px 18px}
+  .section-head h2{font-size:19px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .comments{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:150px;min-height:0}
+  .news-body{padding:0 16px 16px}
+  .update-item{padding:12px 14px}
+  .footer-top{grid-template-columns:1fr;gap:24px}
+  .reco-wrap{grid-template-columns:1fr}
+  .to-top{right:12px;bottom:14px;width:40px;height:40px}
+}
+@media (max-width:420px){
+  .cat-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 + 页头 -->
+<div class="sticky-top">
+  <div class="announce">
+    <div class="announce-in">
+      <span class="tag">本周更新</span>
+      <span>新增 12 条社区条目 · 《夜行电台》第 8 集上线 · 冬季创作者开放日报名开启</span>
+      <a href="#updates">查看全部动态 →</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="header-in">
+      <a class="brand" href="#top" aria-label="激情九九久久九九久久 首页">
+        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e0452c"/>
+              <stop offset="1" stop-color="#b32e1a"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lg1)"/>
+          <path d="M15 12.5 L28.5 20 L15 27.5 Z" fill="#fff"/>
+          <circle cx="31" cy="9" r="3.4" fill="#f2b544"/>
+          <rect x="7" y="16" width="3" height="8" rx="1.5" fill="#ffd9cd" opacity=".85"/>
+        </svg>
+        <span class="brand-name">激情九九久久九九久久
+          <span class="brand-sub">VIDEO COMMUNITY · 短片与栏目</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">社区概览</a>
+        <a href="#featured">精选短片</a>
+        <a href="#updates">更新动态</a>
+        <a href="#categories">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#comments">社区评论</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn" href="#categories">浏览分类</a>
+        <a class="btn btn-primary" href="#featured">今日推荐</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="hero-kicker">原创短片 · 系列栏目 · 创作者社区</span>
+      <h1>激情九九久久九九久久</h1>
+      <p class="hero-lead">一个以<strong>原创短片与系列栏目</strong>为核心的中文视频品牌社区。这里汇集剧情短片、纪录观察、创作者访谈、幕后拆解与社区共创活动，每周更新条目，观众可以按类型、时长与主题找到适合自己的内容，也能在评论区与创作者直接对话。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#featured">看本周精选短片</a>
+        <a class="btn" href="#guide">第一次来怎么逛</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,286</b>在架条目</div>
+        <div><b>47</b>常驻创作者</div>
+        <div><b>每周三</b>栏目更新日</div>
+        <div><b>4.7</b>社区平均评分</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-wave" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#e0452c" stroke-opacity=".22" stroke-width="2"/>
+        <circle cx="60" cy="60" r="40" fill="none" stroke="#c8912f" stroke-opacity=".3" stroke-width="2"/>
+        <circle cx="60" cy="60" r="24" fill="none" stroke="#1f6f6b" stroke-opacity=".3" stroke-width="2"/>
+      </svg>
+      <div class="frame">
+        <img src="https://picsum.photos/seed/jiqing-jiujiu-hero01/720/560" width="720" height="560" alt="社区放映厅现场与主创对谈画面" fetchpriority="high">
+        <div class="hero-badge"><i></i>本周放映厅 · 12 月 03 日 20:00 开播</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户布局 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="channel-rail" aria-label="频道索引">
+    <div class="rail-box">
+      <p class="rail-title">频道索引</p>
+      <ul class="chan-list">
+        <li><a href="#featured">剧情短片 <span>312</span></a></li>
+        <li><a href="#featured">纪录观察 <span>186</span></a></li>
+        <li><a href="#featured">创作者访谈 <span>98</span></a></li>
+        <li><a href="#featured">幕后拆解 <span>144</span></a></li>
+        <li><a href="#featured">城市漫游 <span>121</span></a></li>
+        <li><a href="#featured">实验影像 <span>76</span></a></li>
+        <li><a href="#featured">社区共创 <span>58</span></a></li>
+        <li><a href="#featured">放映厅活动 <span>33</span></a></li>
+        <li><a href="#rank">周榜精选 <span>—</span></a></li>
+        <li><a href="#news">社区资讯 <span>—</span></a></li>
+      </ul>
+      <p class="rail-note">频道按内容形态划分，条目每周三集中更新，活动类条目随报名开放同步上线。</p>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main class="main-col">
+
+    <!-- 1 主题领域概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">OVERVIEW</span>
+          <h2>激情九九久久九九久久 的社区都在看什么</h2>
+        </div>
+        <a class="more" href="#categories">按分类浏览 →</a>
+      </div>
+      <div class="overview">
+        <p>这个社区的内容由几个方向构成：<span class="hl">剧情短片</span>以单集 8—25 分钟为主，多为人文题材与都市生活切面；<span class="hl">纪录观察</span>偏向长线跟拍，单集节奏慢但信息密度高；<span class="hl">创作者访谈</span>围绕具体作品展开，聊拍摄条件、剪辑取舍和选题来源；<span class="hl">幕后拆解</span>则把成片里的一个镜头拆成布光、收音和调色几个部分来讲。</p>
+        <p>目前值得关注的几个具体条目包括《夜行电台》第二季（剧情短片，周三更新）、《三公里以内》城市漫游系列（纪录观察，已更新 14 集）、《剪辑台上的十分钟》幕后拆解栏目（每期讲一个具体剪辑决策），以及每月一次在社区放映厅举办的线下看片会。实验影像与社区共创属于条目较少但讨论活跃的方向，适合已经熟悉常规类型、想找新东西的观众。</p>
+        <p>社区同时维护一份条目时间线，把上线、完结、重剪版发布和活动报名按日期排列，方便按时间顺序回看一个系列是怎么长起来的。对刚接触的观众来说，从剧情短片的单集入手最快；对想长期跟的观众，纪录观察和幕后拆解更适合按周追。</p>
+        <div class="pull">本周重点：12 月 03 日放映厅专场《夜行电台》主创对谈，报名通道在活动条目内开放，名额 120 位。</div>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FEATURED</span>
+          <h2>本周精选短片与栏目条目</h2>
+        </div>
+        <a class="more" href="#rank">看周榜 →</a>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-yexing-diantai01/400/300" width="400" height="300" alt="《夜行电台》第二季夜班播音室场景" loading="lazy">
+            <span class="type">剧情短片</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">夜行电台 第二季</a></h3>
+            <p class="card-desc">以深夜广播节目为线索的都市群像剧，每集围绕一位打进热线的听众展开，第二季把叙事重心移到播音员自身。单集 18 分钟，适合一次看两到三集。</p>
+            <div class="tagrow"><span class="tag">都市群像</span><span class="tag t2">周更</span><span class="tag t3">8 集</span></div>
+            <div class="card-meta"><span>评分 <b>9.1</b></span><span>已更新至第 8 集</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-sangongli02/400/300" width="400" height="300" alt="《三公里以内》城市漫游街巷取景" loading="lazy">
+            <span class="type">纪录观察</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">三公里以内</a></h3>
+            <p class="card-desc">限定在某个社区三公里半径内拍摄的漫游纪录，第 14 集拍的是清晨五点的水产批发市场。没有旁白，靠环境声和摊主对话推进，适合戴耳机看。</p>
+            <div class="tagrow"><span class="tag">城市漫游</span><span class="tag t2">环境声</span><span class="tag t3">14 集</span></div>
+            <div class="card-meta"><span>评分 <b>8.8</b></span><span>双周更新</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-jianjishi03/400/300" width="400" height="300" alt="《剪辑台上的十分钟》后期工作台画面" loading="lazy">
+            <span class="type">幕后拆解</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">剪辑台上的十分钟</a></h3>
+            <p class="card-desc">每期只讲一个具体剪辑决策：为什么这场戏砍掉三秒、跳切放在哪一帧、声画错位怎么用。第 21 期讲的是对话戏里"提前切"的处理方式。</p>
+            <div class="tagrow"><span class="tag">后期方法</span><span class="tag t2">每期 10 分钟</span><span class="tag t3">21 期</span></div>
+            <div class="card-meta"><span>评分 <b>9.0</b></span><span>每周三更新</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-fangyingting04/400/300" width="400" height="300" alt="社区放映厅线下看片会现场" loading="lazy">
+            <span class="type">放映厅活动</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">冬季放映厅 · 主创对谈场</a></h3>
+            <p class="card-desc">12 月 03 日晚八点，放映《夜行电台》第二季第 7、8 集，映后有 40 分钟主创对谈与观众提问。现场设录音区，可带设备记录。</p>
+            <div class="tagrow"><span class="tag">线下活动</span><span class="tag t2">120 位</span><span class="tag t3">免费</span></div>
+            <div class="card-meta"><span>报名 <b>开放中</b></span><span>12 月 03 日</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-chuangzuozhe05/400/300" width="400" height="300" alt="创作者访谈录制现场双人对谈" loading="lazy">
+            <span class="type">创作者访谈</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">拍完第一部短片之后</a></h3>
+            <p class="card-desc">访谈系列第 9 期，对象是《三公里以内》的导演与录音师。聊的是预算只有两万时怎么分配设备与人手，以及漫游类纪录最容易被忽略的收音问题。</p>
+            <div class="tagrow"><span class="tag">创作方法</span><span class="tag t2">访谈</span><span class="tag t3">第 9 期</span></div>
+            <div class="card-meta"><span>评分 <b>8.6</b></span><span>62 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-shiyanyingxiang06/400/300" width="400" height="300" alt="实验影像《回声层》抽象画面构图" loading="lazy">
+            <span class="type">实验影像</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">回声层</a></h3>
+            <p class="card-desc">以老旧楼道混响为素材的实验短片，全片 11 分钟无对白，画面由固定机位长镜头与声音波形可视化交替构成。适合对声音设计感兴趣的观众。</p>
+            <div class="tagrow"><span class="tag">声音设计</span><span class="tag t2">无对白</span><span class="tag t3">11 分钟</span></div>
+            <div class="card-meta"><span>评分 <b>8.4</b></span><span>单集完结</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-gongchuang07/400/300" width="400" height="300" alt="社区共创项目《一条街的十二个中午》拍摄现场" loading="lazy">
+            <span class="type">社区共创</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">一条街的十二个中午</a></h3>
+            <p class="card-desc">由 12 位社区成员各自拍摄同一条街的正午片段，剪成一条 24 分钟合集。画面风格不统一，但拼起来能看到一天里街道光线的完整变化。</p>
+            <div class="tagrow"><span class="tag">共创</span><span class="tag t2">合集</span><span class="tag t3">24 分钟</span></div>
+            <div class="card-meta"><span>评分 <b>8.2</b></span><span>12 位作者</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiqing-tianqi08/400/300" width="400" height="300" alt="剧情短片《明天的天气》室内对话戏" loading="lazy">
+            <span class="type">剧情短片</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#featured">明天的天气</a></h3>
+            <p class="card-desc">一间出租屋、两个角色、一次搬家前的通宵收拾。全片只有一个场景，靠台词节奏和道具位置变化推进，是社区里被反复讨论的低成本样本。</p>
+            <div class="tagrow"><span class="tag">单场景</span><span class="tag t2">低成本</span><span class="tag t3">23 分钟</span></div>
+            <div class="card-meta"><span>评分 <b>8.9</b></span><span>单集完结</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 / 动态 -->
+    <section class="section" id="updates">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">UPDATES</span>
+          <h2>最新更新与社区动态</h2>
+        </div>
+        <span class="more">截至 11 月 29 日</span>
+      </div>
+      <div class="updates">
+        <div class="update-item">
+          <span class="update-time">11-29 10:20</span>
+          <div><strong>《夜行电台》第二季第 8 集上线</strong><p>本集为季中转折，播音员线正式揭开，片尾附主创音轨评论版入口。</p></div>
+          <span class="update-kind">新集上线</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-28 19:00</span>
+          <div><strong>《三公里以内》第 14 集「五点的水产市场」发布</strong><p>全程环境声录制，建议佩戴耳机；同页附录音设备清单。</p></div>
+          <span class="update-kind">新集上线</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-28 14:30</span>
+          <div><strong>冬季放映厅报名开放，名额 120 位</strong><p>12 月 03 日 20:00 开播，映后设 40 分钟主创对谈与观众提问环节。</p></div>
+          <span class="update-kind">活动报名</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-27 16:10</span>
+          <div><strong>《剪辑台上的十分钟》第 21 期更新</strong><p>本期拆解对话戏中的「提前切」，附两版对比片段与时间码标注。</p></div>
+          <span class="update-kind">栏目更新</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-26 11:45</span>
+          <div><strong>《明天的天气》上线导演评论音轨</strong><p>逐场讲解单场景调度与道具位置变化的设计意图，全长 46 分钟。</p></div>
+          <span class="update-kind">音轨上线</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-25 20:00</span>
+          <div><strong>社区共创项目《一条街的十二个中午》征集第二期</strong><p>本期主题改为「傍晚六点」，投稿截止 12 月 20 日，成片统一调色。</p></div>
+          <span class="update-kind">征集开启</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-24 09:30</span>
+          <div><strong>条目评分规则调整：新增「制作完成度」维度</strong><p>评分由叙事、影像、声音、完成度四项构成，历史条目分数同步重算。</p></div>
+          <span class="update-kind">规则调整</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-23 18:40</span>
+          <div><strong>实验影像单元《回声层》开放幕后素材包</strong><p>含原始楼道录音 6 段与波形可视化工程文件，供二次创作使用。</p></div>
+          <span class="update-kind">素材开放</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-22 15:20</span>
+          <div><strong>《拍完第一部短片之后》第 9 期上线</strong><p>导演与录音师对谈两万元预算下的设备与人手分配，附完整器材表。</p></div>
+          <span class="update-kind">栏目更新</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-21 12:00</span>
+          <div><strong>剧情短片频道新增「单场景」标签筛选</strong><p>可按场景数量、时长、是否含旁白三个条件组合筛选条目。</p></div>
+          <span class="update-kind">功能更新</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="categories">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">CATEGORIES</span>
+          <h2>按类型找条目</h2>
+        </div>
+        <span class="more">点击标签筛选</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="分类筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="剧情短片" aria-pressed="false">剧情短片</button>
+        <button type="button" data-filter="纪录观察" aria-pressed="false">纪录观察</button>
+        <button type="button" data-filter="幕后拆解" aria-pressed="false">幕后拆解</button>
+        <button type="button" data-filter="访谈" aria-pressed="false">创作者访谈</button>
+      </div>
+      <div class="cat-grid" id="catGrid">
+        <a class="cat-card" href="#featured" data-cat="剧情短片"><b>剧情短片</b><span>单集 8—25 分钟，都市群像与人文题材为主</span><em>312 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="纪录观察"><b>纪录观察</b><span>长线跟拍与城市漫游，环境声优先</span><em>186 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="访谈"><b>创作者访谈</b><span>围绕具体作品的创作方法对谈</span><em>98 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="幕后拆解"><b>幕后拆解</b><span>单点讲透一个拍摄或后期决策</span><em>144 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="纪录观察"><b>城市漫游</b><span>限定半径内的街道与市场观察</span><em>121 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="剧情短片"><b>实验影像</b><span>无对白、声音先行、形式探索</span><em>76 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="纪录观察"><b>社区共创</b><span>多人同题拍摄，成片统一剪辑</span><em>58 条</em></a>
+        <a class="cat-card" href="#featured" data-cat="访谈"><b>放映厅活动</b><span>线下看片、主创对谈与观众提问</span><em>33 条</em></a>
+      </div>
+      <div class="no-result" id="catEmpty">该类型下暂无符合条件的条目，可切换其他分类查看。</div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">IN-DEPTH</span>
+          <h2>深度解析：四种类型到底差在哪</h2>
+        </div>
+      </div>
+      <div class="deep">
+        <p>社区里最常被混淆的是纪录观察与城市漫游。两者都拍真实场景，但目的不同：纪录观察关心一个人或一件事在时间里的变化，通常需要跟拍数月；城市漫游关心的是一个空间在一天里的状态，拍摄周期短、单集独立。判断方法很直接——看条目简介里有没有明确的时间跨度，跨度超过一个月的基本属于前者。</p>
+
+        <h3>剧情短片与实验影像的分界</h3>
+        <p>剧情短片的核心是人物关系推进，即使只有一个场景，也需要有可辨识的起承转合；实验影像则允许放弃叙事，把重心放在声音、构图或剪辑节奏上。像《明天的天气》虽然只有一个出租屋场景，但两个角色在搬家过程中对彼此的态度发生了明确变化，属于剧情短片；《回声层》全片无对白、画面服务于声场结构，属于实验影像。</p>
+        <ul>
+          <li><b>看简介动词：</b>出现「讲述」「围绕」多为剧情短片，出现「记录」「呈现」多为纪录观察。</li>
+          <li><b>看时长结构：</b>单集 20 分钟以上且一次完结的，多为独立短片；分集编号连续的，多为系列栏目。</li>
+          <li><b>看声音署名：</b>实验影像通常单独标注声音设计，剧情短片则标注配乐。</li>
+        </ul>
+
+        <h3>幕后拆解和创作者访谈怎么选</h3>
+        <p>两者都讲创作，但形式差别明显。幕后拆解是单点深入，一期只回答一个问题，比如「这场对话戏为什么提前切」，看完能直接用在剪辑里；创作者访谈是整体视角，会聊预算、团队、选题来源和踩过的坑，信息密度低但更接近真实工作状态。想解决具体技术问题看拆解，想了解一个作品是怎么被做出来的看访谈。</p>
+
+        <div class="table-scroll">
+          <table class="compare">
+            <caption style="text-align:left;font-size:13px;color:#6f6864;padding-bottom:6px">四类条目对照（按社区常见判断维度）</caption>
+            <thead>
+              <tr><th>类型</th><th>典型时长</th><th>更新节奏</th><th>适合什么时候看</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>剧情短片</td><td>8—25 分钟</td><td>周更或单集完结</td><td>有整块时间、想跟着人物走一段</td></tr>
+              <tr><td>纪录观察</td><td>20—45 分钟</td><td>双周更</td><td>愿意慢下来、戴耳机听环境声</td></tr>
+              <tr><td>幕后拆解</td><td>8—12 分钟</td><td>每周三</td><td>碎片时间、想解决一个具体问题</td></tr>
+              <tr><td>创作者访谈</td><td>45—70 分钟</td><td>不定期</td><td>通勤或做饭时当播客听</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>评分维度调整后怎么看分数</h3>
+        <p>11 月 24 日起，条目评分由叙事、影像、声音、制作完成度四项构成。这带来一个实际影响：低成本但完成度高的作品分数会被抬高，画面漂亮但收尾仓促的作品则会被拉低。看分数时建议展开四项明细，如果声音一项明显偏低，多半是同期收音条件受限，不代表整体质量差。</p>
+      </div>
+    </section>
+
+    <!-- 6 观看指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">GUIDE</span>
+          <h2>观看顺序与投入判断</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>先看一部单集完结的剧情短片</b><p>推荐《明天的天气》，23 分钟，一个场景两个角色。看完能大致判断自己是否适应社区的叙事节奏——偏慢、重台词、少配乐。</p></li>
+        <li><b>再挑一集城市漫游试声音</b><p>《三公里以内》第 14 集全程环境声，戴耳机看十分钟就知道自己喜不喜欢这种没有旁白的观察方式。不喜欢的话，纪录观察这一类可以整体跳过。</p></li>
+        <li><b>按兴趣补幕后拆解</b><p>如果你自己也拍东西，《剪辑台上的十分钟》按主题挑着看即可，不必从头追。第 21 期讲对话戏剪辑，第 17 期讲声画错位，是社区里被引用最多的两期。</p></li>
+        <li><b>决定要不要长期跟一个系列</b><p>判断依据是更新稳定性而非单集质量。周更系列适合按周追；双周更的纪录观察更适合攒两三集一起看，避免节奏被打断。</p></li>
+        <li><b>参与一次放映厅或共创</b><p>线下活动能直接和主创对话，共创项目则能拿到原始素材练手。两者都不要求创作经验，报名后按活动条目里的说明提交即可。</p></li>
+      </ol>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>常见问题</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>剧情短片一般多久更新一次？</summary>
+          <p>社区内周更系列集中在每周三上线，单集完结型短片则没有固定日期，通常随创作者完成度发布。像《夜行电台》第二季是标准周更，共 8 集；《明天的天气》这类单集作品发布后不再更新，但可能追加导演评论音轨。</p>
+        </details>
+        <details>
+          <summary>纪录观察和城市漫游有什么区别？</summary>
+          <p>纪录观察有明确的时间跨度，通常跟拍一个人或一件事数月以上，关心变化；城市漫游限定空间半径，拍摄周期短，单集独立，关心某个地点在特定时段的状态。看简介里有没有时间跨度描述是最快的判断方式。</p>
+        </details>
+        <details>
+          <summary>第一次接触，从哪个条目开始看比较好？</summary>
+          <p>建议从《明天的天气》入手，23 分钟单场景，叙事完整，不需要前情。如果更想先感受社区的声音处理风格，可以看《三公里以内》第 14 集，全程环境声，十分钟就能判断喜好。</p>
+        </details>
+        <details>
+          <summary>这类短片的评判标准通常是什么？</summary>
+          <p>社区评分由叙事、影像、声音、制作完成度四项构成。叙事看人物关系是否有推进，影像看构图与光线是否服务内容，声音看同期收音与后期处理是否干净，完成度看收尾是否仓促。四项明细在条目页可展开查看。</p>
+        </details>
+        <details>
+          <summary>幕后拆解适合没有拍摄经验的人看吗？</summary>
+          <p>适合。每期只讲一个具体决策，比如某场戏为什么提前切、跳切放在哪一帧，不预设专业背景，画面会同步标注时间码和对比片段。想动手练的话，配合开放的素材包一起看效果更好。</p>
+        </details>
+        <details>
+          <summary>社区共创项目投稿有什么要求？</summary>
+          <p>第二期主题是「傍晚六点」，需提交同一条街在傍晚六点前后的原始素材，时长不少于 3 分钟，画面稳定、声音可辨即可，不要求专业设备。投稿截止 12 月 20 日，入选素材由社区统一剪辑调色。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">COMMENTS</span>
+          <h2>社区评论</h2>
+        </div>
+        <span class="more">近 7 天 236 条</span>
+      </div>
+      <div class="comments">
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e0452c">林</span><b>林间慢跑</b><time>11-29</time></div>
+          <p>《夜行电台》第 8 集把播音员线揭开之后，前面七集里那些看似随意的热线对话全都能对上，重看一遍发现埋了不少细节。</p>
+          <span class="on">评论《夜行电台 第二季》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#1f6f6b">周</span><b>周末剪片</b><time>11-29</time></div>
+          <p>第 21 期那个提前切的讲法很实用，我把自己上周剪的一段对话戏按这个思路重剪，节奏确实紧了。希望能多出几期讲跳切的。</p>
+          <span class="on">评论《剪辑台上的十分钟》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#c8912f">海</span><b>海边捡石头</b><time>11-28</time></div>
+          <p>《三公里以内》第 14 集戴耳机看的，水产市场那种凌晨的嘈杂感很真实，没有旁白反而更专注。就是 40 分钟有点长，我分两次看完的。</p>
+          <span class="on">评论《三公里以内》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#7a5aa8">陈</span><b>陈小满</b><time>11-28</time></div>
+          <p>《明天的天气》是我今年看过最舒服的低成本短片，一个屋子两个人收拾东西，台词不刻意，道具位置变化把时间感做出来了。</p>
+          <span class="on">评论《明天的天气》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#3b7fa8">老</span><b>老张看片</b><time>11-28</time></div>
+          <p>评分改成四项之后，《回声层》的分数明显上来了，声音一项拉得很高。不过我个人觉得它的画面支撑不了 11 分钟，中段有点走神。</p>
+          <span class="on">评论《回声层》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e0452c">阿</span><b>阿岚</b><time>11-27</time></div>
+          <p>报名了 12 月 3 号的放映厅，第一次参加线下场。想问一下现场对谈环节可以带录音设备吗？简介里写设了录音区，想确认下。</p>
+          <span class="on">评论冬季放映厅活动</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#1f6f6b">米</span><b>米粒不睡</b><time>11-27</time></div>
+          <p>《拍完第一部短片之后》第 9 期当播客听完了，两万预算那段讲得很具体，器材表直接照着抄了一份。缺点是音质一般，可能录制条件有限。</p>
+          <span class="on">评论创作者访谈系列</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#c8912f">石</span><b>石门路口</b><time>11-26</time></div>
+          <p>共创第一期《一条街的十二个中午》拼起来看确实有意思，但十二个人画面风格差太多，衔接处有点跳。第二期统一调色应该会好一些。</p>
+          <span class="on">评论社区共创项目</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#7a5aa8">夜</span><b>夜班归来</b><time>11-26</time></div>
+          <p>《夜行电台》第一季更闷，第二季明显把重心移到播音员自己身上之后好看多了。不过我还是更喜欢第一季那种一集一个陌生人的结构。</p>
+          <span class="on">评论《夜行电台 第二季》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#3b7fa8">小</span><b>小满不忙</b><time>11-25</time></div>
+          <p>建议城市漫游系列标注一下「是否需要耳机」，第 14 集我是外放看的，后来戴耳机重看才发现漏了好多细节，前十分钟白看了。</p>
+          <span class="on">评论城市漫游频道</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e0452c">郭</span><b>郭果果</b><time>11-25</time></div>
+          <p>幕后拆解能不能出一期讲调色的？现在讲的都是剪辑和声音，影像那块一直没覆盖，社区里拍片的朋友应该都挺想看。</p>
+          <span class="on">评论《剪辑台上的十分钟》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#1f6f6b">北</span><b>北纬三十</b><time>11-24</time></div>
+          <p>四项评分明细展开之后好用多了，之前只看总分经常踩坑。现在看到声音一项低于 7 分的条目我会先听十分钟再决定要不要继续。</p>
+          <span class="on">评论评分规则调整</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#c8912f">竹</span><b>竹影摇窗</b><time>11-24</time></div>
+          <p>《明天的天气》的导演评论音轨值回票价，逐场讲道具位置变化那段特别细。46 分钟有点长，但比正片信息量还大。</p>
+          <span class="on">评论《明天的天气》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#7a5aa8">一</span><b>一只耳朵</b><time>11-23</time></div>
+          <p>《回声层》的素材包下载了，楼道录音那六段质量不错，我用其中两段做了个短混音，希望这种开放素材的做法能延续下去。</p>
+          <span class="on">评论《回声层》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#3b7fa8">路</span><b>路边摊主</b><time>11-23</time></div>
+          <p>看完《三公里以内》第 14 集特意早上五点去了趟市场，镜头里那个卖鱼的大姐还在，感觉挺奇妙的。这类片子就是有这种后劲。</p>
+          <span class="on">评论《三公里以内》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e0452c">许</span><b>许三页</b><time>11-22</time></div>
+          <p>说实话我对实验影像这类一直不太感冒，形式大于内容的感觉比较强。不过《回声层》声音确实做得好，算是例外。</p>
+          <span class="on">评论实验影像频道</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">NEWS</span>
+          <h2>社区资讯</h2>
+        </div>
+      </div>
+      <div class="news-list">
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiqing-news-yexing01/600/400" width="600" height="400" alt="《夜行电台》第二季季中转折剧照" loading="lazy">
+          <div class="news-body">
+            <div class="news-date">2026-11-29</div>
+            <h3><a href="#news">《夜行电台》第二季进入季中转折，第 8 集开放评论音轨版</a></h3>
+            <p>第 8 集上线后，主创同步开放了带评论音轨的版本，逐场说明本季结构设计与埋线位置，适合重看时配合使用。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiqing-news-pingfen02/600/400" width="600" height="400" alt="条目评分四项明细界面示意" loading="lazy">
+          <div class="news-body">
+            <div class="news-date">2026-11-24</div>
+            <h3><a href="#news">条目评分新增「制作完成度」维度，历史条目分数同步重算</a></h3>
+            <p>评分由叙事、影像、声音、制作完成度四项构成。低成本但完成度高的条目分数普遍上调，画面出色但收尾仓促的则有所回落。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiqing-news-gongchuang03/600/400" width="600" height="400" alt="社区共创第二期征集主题「傍晚六点」海报" loading="lazy">
+          <div class="news-body">
+            <div class="news-date">2026-11-25</div>
+            <h3><a href="#news">共创项目第二期主题定为「傍晚六点」，投稿截止 12 月 20 日</a></h3>
+            <p>第一期《一条街的十二个中午》收获 12 位作者投稿，第二期改为统一调色以改善衔接，投稿素材时长要求不少于 3 分钟。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiqing-news-sucai04/600/400" width="600" height="400" alt="《回声层》幕后素材包录音文件列表" loading="lazy">
+          <div class="news-body">
+            <div class="news-date">2026-11-23</div>
+            <h3><a href="#news">《回声层》开放幕后素材包，含六段原始楼道录音</a></h3>
+            <p>素材包内附波形可视化工程文件，允许二次创作使用。创作者表示希望看到更多基于环境声的短片出现。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiqing-news-shaixuan05/600/400" width="600" height="400" alt="剧情短片频道筛选条件面板" loading="lazy">
+          <div class="news-body">
+            <div class="news-date">2026-11-21</div>
+            <h3><a href="#news">剧情短片频道上线「单场景」标签筛选</a></h3>
+            <p>可按场景数量、时长、是否含旁白三个条件组合筛选。目前标注为单场景的条目共 47 条，低成本创作样本集中在其中。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/jiqing-news-fangying06/600/400" width="600" height="400" alt="冬季放映厅活动场地与排片表" loading="lazy">
+          <div class="news-body">
+            <div class="news-date">2026-11-28</div>
+            <h3><a href="#news">冬季放映厅 12 月 03 日开播，设 40 分钟主创对谈</a></h3>
+            <p>现场放映《夜行电台》第二季第 7、8 集，映后设提问环节与录音区，名额 120 位，报名免费。</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">RELATED</span>
+          <h2>延伸方向</h2>
+        </div>
+      </div>
+      <div class="reco-wrap">
+        <a class="reco" href="#featured"><i>方向</i>单场景低成本短片</a>
+        <a class="reco" href="#featured"><i>方向</i>环境声纪录</a>
+        <a class="reco" href="#featured"><i>方向</i>对话戏剪辑方法</a>
+        <a class="reco" href="#featured"><i>方向</i>无对白实验影像</a>
+        <a class="reco" href="#featured"><i>方向</i>多人同题共创</a>
+        <a class="reco" href="#featured"><i>方向</i>城市市场与街巷观察</a>
+        <a class="reco" href="#featured"><i>方向</i>导演评论音轨</a>
+        <a class="reco" href="#featured"><i>方向</i>两万元预算拍摄方案</a>
+      </div>
+    </section>
+
+    <!-- 11 热门榜单 -->
+    <section class="section" id="rank">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">RANKING</span>
+          <h2>本周热度榜</h2>
+        </div>
+        <span class="more">按 7 日播放与讨论量</span>
+      </div>
+      <div class="rank">
+        <ol>
+          <li><b>夜行电台 第二季<small>第 8 集 · 剧情短片 · 周更</small></b><em>9.1</em></li>
+          <li><b>剪辑台上的十分钟<small>第 21 期「提前切」· 幕后拆解</small></b><em>9.0</em></li>
+          <li><b>明天的天气<small>单场景 · 23 分钟 · 附导演音轨</small></b><em>8.9</em></li>
+          <li><b>三公里以内<small>第 14 集「五点的水产市场」· 纪录观察</small></b><em>8.8</em></li>
+          <li><b>拍完第一部短片之后<small>第 9 期 · 创作者访谈 · 62 分钟</small></b><em>8.6</em></li>
+          <li><b>回声层<small>无对白 · 声音设计 · 素材包开放</small></b><em>8.4</em></li>
+          <li><b>一条街的十二个中午<small>社区共创 · 12 位作者 · 24 分钟</small></b><em>8.2</em></li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="side-col" aria-label="辅助栏">
+
+    <div class="side-card">
+      <h3>站内查找条目</h3>
+      <form class="mini-search" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="输入条目名或类型，如 夜行电台" aria-label="查找社区条目">
+        <button type="submit">查找</button>
+      </form>
+      <p class="search-out" id="searchOut" aria-live="polite">可查找：夜行电台、三公里以内、明天的天气、回声层、剪辑台上的十分钟等。</p>
+    </div>
+
+    <div class="side-card">
+      <h3>更新速览</h3>
+      <ul class="side-list">
+        <li><span>新集</span><a href="#updates">夜行电台 第二季 第 8 集<small>11-29 · 剧情短片</small></a></li>
+        <li><span>新集</span><a href="#updates">三公里以内 第 14 集<small>11-28 · 纪录观察</small></a></li>
+        <li><span>报名</span><a href="#updates">冬季放映厅主创对谈场<small>12-03 · 120 位</small></a></li>
+        <li><span>栏目</span><a href="#updates">剪辑台上的十分钟 第 21 期<small>11-27 · 幕后拆解</small></a></li>
+        <li><span>征集</span><a href="#updates">共创第二期「傍晚六点」<small>截止 12-20</small></a></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h3>本周热榜</h3>
+      <ul class="side-list">
+        <li><span>01</span><a href="#rank">夜行电台 第二季<small>评分 9.1</small></a></li>
+        <li><span>02</span><a href="#rank">剪辑台上的十分钟<small>评分 9.0</small></a></li>
+        <li><span>03</span><a href="#rank">明天的天气<small>评分 8.9</small></a></li>
+        <li><span>04</span><a href="#rank">三公里以内<small>评分 8.8</small></a></li>
+        <li><span>05</span><a href="#rank">拍完第一部短片之后<small>评分 8.6</small></a></li>
+      </ul>
+    </div>
+
+    <div class="side-quote">
+      <b>创作者的话</b>
+      「我们拍《三公里以内》的时候没想过要做成系列，只是想弄清楚自己住的地方早上五点是什么样子。后来发现，一个空间的真实感基本都藏在没人注意的时段里。」
+      <cite>——《三公里以内》导演 · 创作者访谈第 9 期</cite>
+    </div>
+
+  </aside>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-in">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#e0452c"/>
+            <path d="M15 12.5 L28.5 20 L15 27.5 Z" fill="#fff"/>
+            <circle cx="31" cy="9" r="3.4" fill="#f2b544"/>
+          </svg>
+          <span class="brand-name" style="color:#fff">激情九九久久九九久久
+            <span class="brand-sub" style="color:#a89e98">VIDEO COMMUNITY · 短片与栏目</span>
+          </span>
+        </div>
+        <p class="footer-desc">以原创短片、纪录观察、幕后拆解与创作者访谈为核心的中文视频社区，每周三集中更新条目，每月举办一次线下放映厅活动，不定期开放共创征集与创作素材。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">剧情短片</a></li>
+          <li><a href="#featured">纪录观察</a></li>
+          <li><a href="#featured">幕后拆解</a></li>
+          <li><a href="#featured">创作者访谈</a></li>
+          <li><a href="#featured">实验影像</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区参与</h4>
+        <ul>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#categories">分类入口</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#comments">社区评论</a></li>
+          <li><a href="#rank">本周热度榜</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>了解社区</h4>
+        <ul>
+          <li><a href="#overview">社区概览</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>条目评分由叙事、影像、声音、制作完成度四项构成；播放与讨论数据按 7 日周期统计。页面内条目名称、评分与活动信息为社区展示内容。</p>
+      <p>© 2026 激情九九久久九九久久 视频社区 · 内容版权归各创作者所有</p>
+    </div>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="回到顶部">↑</a>
+
+<script>
+(function(){
+  // 分类筛选
+  var bar = document.querySelector('.filter-bar');
+  var grid = document.getElementById('catGrid');
+  var empty = document.getElementById('catEmpty');
+  if(bar && grid){
+    bar.addEventListener('click', function(e){
+      var btn = e.target.closest('button[data-filter]');
+      if(!btn) return;
+      var f = btn.getAttribute('data-filter');
+      bar.querySelectorAll('button').forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      var shown = 0;
+      grid.querySelectorAll('.cat-card').forEach(function(card){
+        var hit = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.hidden = !hit;
+        if(hit) shown++;
+      });
+      if(empty) empty.classList.toggle('show', shown === 0);
+    });
+  }
+
+  // 站内查找
+  var items = [
+    {name:'夜行电台 第二季', type:'剧情短片', id:'#featured', note:'周更 · 已更新至第 8 集'},
+    {name:'三公里以内', type:'纪录观察', id:'#featured', note:'第 14 集「五点的水产市场」'},
+    {name:'明天的天气', type:'剧情短片', id:'#featured', note:'单场景 · 23 分钟 · 附导演音轨'},
+    {name:'剪辑台上的十分钟', type:'幕后拆解', id:'#featured', note:'第 21 期「提前切」'},
+    {name:'回声层', type:'实验影像', id:'#featured', note:'无对白 · 声音设计 · 素材包开放'},
+    {name:'拍完第一部短片之后', type:'创作者访谈', id:'#featured', note:'第 9 期 · 62 分钟'},
+    {name:'一条街的十二个中午', type:'社区共创', id:'#featured', note:'12 位作者 · 24 分钟'},
+    {name:'冬季放映厅主创对谈场', type:'放映厅活动', id:'#updates', note:'12 月 03 日 · 120 位'}
+  ];
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var out = document.getElementById('searchOut');
+  if(form && input && out){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var q = input.value.trim().toLowerCase();
+      if(!q){
+        out.textContent = '请输入条目名或类型，例如「夜行电台」「纪录观察」。';
+        return;
+      }
+      var hits = items.filter(function(it){
+        return it.name.toLowerCase().indexOf(q) > -1 || it.type.toLowerCase().indexOf(q) > -1;
+      });
+      if(hits.length === 0){
+        out.innerHTML = '没有找到与「<b>' + escapeHtml(input.value.trim()) + '</b>」相关的条目，可试试「夜行电台」「纪录观察」「共创」。';
+        return;
+      }
+      out.innerHTML = '找到 ' + hits.length + ' 条：' + hits.map(function(it){
+        return '<a href="' + it.id + '" style="color:#b32e1a;font-weight:700">' + escapeHtml(it.name) + '</a>（' + escapeHtml(it.type) + '，' + escapeHtml(it.note) + '）';
+      }).join('；');
+    });
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+})();
+</script>
+</body>
+            </html>
